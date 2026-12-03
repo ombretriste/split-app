@@ -1,9 +1,15 @@
 # SplitCTRL
 
-Versión 0.1.0 · by OmT Finance
+Versión 0.2.0 · by OmT Finance
 
 App web (PWA) para dividir un PDF en varios archivos y poner nombre a cada uno. Mismo estilo que las
 demás apps de OmT Finance, en rojo carmín.
+
+Desde la 0.2.0, como UnderCTRL 2.0 y el resto: **estilo Apple por defecto** (fondo liso, listas
+agrupadas, colores del sistema; bloque `:root[data-ui="apple"]` al final de `styles.css`) y el
+**estilo OmT** como opción en ⋯ › Opciones de visualización, con fondos más vivos. Icono nuevo (hoja
+blanca partida por una línea de corte sobre degradado carmín), con su animación de entrada, entrada
+el doble de rápida e **Instrucciones de uso** en el menú ⋯.
 
 ## Funciones
 
